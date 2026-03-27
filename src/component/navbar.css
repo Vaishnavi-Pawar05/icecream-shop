@@ -1,0 +1,16 @@
+.navbar{
+    background-color: rgb(199, 136, 136);
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+}
+span{
+    font-size: 20px;
+   
+    color: white;
+}
+.nav-link{
+    text-decoration: none;
+     font-size: 20px;
+     color: white;
+}
